@@ -1,0 +1,6 @@
+{
+  "name": "Chinguitti Knowledge Hub",
+  "description": "Comprehensive platform for preserving and exploring the history, ancient manuscripts, UNESCO architecture, and cultural heritage of Chinguitti (Mauritania) with an AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
